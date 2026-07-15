@@ -1,0 +1,22 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:unified="sap.ui.unified">
+  <Dialog id="fileUploadDialog" title="File Upload" draggable="true" resizable="true" contentWidth="600px">
+    <content>
+      <VBox class="sapUiSmallMarginBeginEnd">
+          <!-- File Uploader -->
+          <unified:FileUploader
+            id="IDFileUpload"
+            width="100%"
+            buttonText="{i18n>browseBtnLbl}"
+            placeholder="{i18n>uploadPlaceholder}"
+            change="onUploadComplete"
+            icon="sap-icon://open-folder" 
+          />
+      </VBox>
+    </content>     
+    <buttons>
+      <Button text="{i18n>ok}" press="onUploadPress" type="Emphasized"/>
+      <Button text="{i18n>template}" press="onDownloadTemplate" visible="true" />
+      <Button text="{i18n>close}" press="onUploadFileDialogClose" />
+    </buttons>
+  </Dialog>
+</core:FragmentDefinition>

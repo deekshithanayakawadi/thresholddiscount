@@ -1,0 +1,16 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:unified="sap.ui.unified">
+  <Dialog id="IDPostDialog" title="{i18n>postDetails}" draggable="true" resizable="true" contentHeight="60%" verticalScrolling= "false">
+    <content>
+      <MessageView id="IDReponseMessageView" items="{jExcelModel>/finalpostResponse}"  >
+          <MessageItem
+          type="{jExcelModel>type}"
+          title="{jExcelModel>row} : {jExcelModel>message}" > 
+          </MessageItem>    
+      </MessageView>          	
+    </content>
+   <!--footer buttons-->
+    <endButton>
+      <Button text="{i18n>close}" press="onFinalPostClose" />
+    </endButton>
+  </Dialog>
+</core:FragmentDefinition>

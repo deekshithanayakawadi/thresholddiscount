@@ -1,0 +1,40 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:unified="sap.ui.unified">
+  <Dialog id="IDsimulateDialog" title="{i18n>simulate}" draggable="true" resizable="true" >
+    <content>
+      <VBox class="sapUiSmallMarginBegin">
+        <Table id="IDSimultaeTable" items="{jExcelModel>/formattedExcelData}">
+          <columns>
+           <Column>
+              <Text text="{i18n>simulate.ThresholdNumber}"/>
+            </Column>
+            <Column>
+              <Text text="{i18n>simulate.ThresholdDescription}"/>
+            </Column>
+            <Column>
+              <Text text="{i18n>simulate.Category}"/>
+            </Column>
+            <Column>
+              <Text text="{i18n>simulate.CategoryValue}"/>
+            </Column>   
+          </columns>
+          <items>
+            <ColumnListItem>
+              <cells>
+                <Text text="{jExcelModel>ThresholdNumber}"/>
+                <Text text="{jExcelModel>ThresholdDescription}"/>
+                <Text text="{jExcelModel>Category}"/>
+                <Text text="{jExcelModel>CategoryValue}"/>
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </VBox>
+    </content>
+    <beginButton>
+      <Button  text="{i18n>save}" press="onSavePress" />
+    </beginButton>
+    <endButton>
+      <Button text="{i18n>close}" press="onSimulateDialogClose" />
+    </endButton>
+  </Dialog>
+</core:FragmentDefinition>
